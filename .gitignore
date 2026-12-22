@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Project data and generated outputs
+data/raw/*.csv
+data/processed/*
+!data/processed/.gitkeep
+reports/eda/*
+!reports/eda/.gitkeep
+reports/model_evaluation/*
+!reports/model_evaluation/.gitkeep
+models/*
+!models/.gitkeep
+
+# Local environments
+.venv/
+venv/
+.env
+.DS_Store
